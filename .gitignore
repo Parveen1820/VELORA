@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+backend/data/
+backend/.token-secret
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+npm-debug.log*
+backend/src/backend/data/
